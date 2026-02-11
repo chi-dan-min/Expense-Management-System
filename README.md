@@ -30,3 +30,5 @@ Streamlit frontend application and a FastAPI backend server.
    ```commandline
    streamlit run frontend/app.py
    ```
+![Add/Update Tab](img1.png)
+![Analytics Tab](img2.png)
