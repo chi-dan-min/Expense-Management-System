@@ -1,0 +1,130 @@
+2026-02-09 17:31:23,694 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 17:31:23,766 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2035-08-05
+2026-02-09 17:32:17,293 -db_helper -INFO -fetch_expenses_for_date called with 2024-09-30
+2026-02-09 17:32:17,367 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2035-08-05
+2026-02-09 17:37:54,315 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:02:49,843 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-09 21:03:16,064 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:09:09,578 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:09:42,012 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:09:56,310 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:12:06,756 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:12:25,210 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:14:30,095 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:15:01,938 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:15:30,943 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-09 21:16:19,265 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 13:53:16,221 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 13:57:49,836 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 13:57:53,983 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 13:57:58,603 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-09
+2026-02-11 13:58:07,941 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 13:58:46,336 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 13:58:53,247 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 13:59:05,944 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-05
+2026-02-11 13:59:26,889 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-05
+2026-02-11 14:00:28,714 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:01:03,010 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:01:15,503 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:01:24,701 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:01:28,757 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 14:01:33,909 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:01:36,310 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:02:13,406 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 14:02:18,259 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:03:40,433 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:03:54,523 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 14:51:17,920 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 14:51:22,286 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:53:51,777 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 14:53:56,340 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 14:53:58,353 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:55:35,974 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 14:57:27,868 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-23
+2026-02-11 14:57:32,806 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-31
+2026-02-11 15:02:33,123 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 15:02:35,265 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-09
+2026-02-11 15:02:41,241 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 15:02:49,887 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 15:02:55,917 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 15:04:13,322 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-02
+2026-02-11 15:04:17,705 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 15:04:22,837 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-03
+2026-02-11 15:15:23,537 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-03
+2026-02-11 15:15:30,660 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 15:15:39,881 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-08
+2026-02-11 15:15:41,294 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:16:28,127 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:16:30,201 -db_helper -INFO -delete_expenses_for_date called with 2024-08-07
+2026-02-11 15:19:19,198 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-08
+2026-02-11 15:19:22,466 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:19:34,253 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:19:36,317 -db_helper -INFO -delete_expenses_for_date called with 2024-08-07
+2026-02-11 15:21:38,056 -db_helper -INFO -fetch_expenses_for_date called with 2024-09-30
+2026-02-11 15:21:38,173 -db_helper -INFO -insert_expense called with date: 2024-08-7, amount: 40, category: Food, notes: Eat tasty samosa chat
+2026-02-11 15:21:55,244 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:21:56,910 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-08
+2026-02-11 15:21:58,849 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:22:04,329 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:22:11,941 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-08
+2026-02-11 15:22:15,825 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:22:39,240 -db_helper -INFO -fetch_expenses_for_date called with 2024-09-30
+2026-02-11 15:22:39,338 -db_helper -INFO -delete_expenses_for_date called with 2024-08-07
+2026-02-11 15:23:07,126 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 15:23:09,986 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:25:40,402 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:25:42,479 -db_helper -INFO -delete_expenses_for_date called with 2024-08-07
+2026-02-11 15:29:47,971 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:29:48,784 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:29:50,867 -db_helper -INFO -delete_expenses_for_date called with 2024-08-07
+2026-02-11 15:31:50,879 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:31:56,282 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 15:32:02,574 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:32:16,920 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:32:45,403 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:35:19,157 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:36:05,711 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:36:09,465 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 15:36:11,540 -db_helper -INFO -delete_expenses_for_date called with 2024-08-07
+2026-02-11 15:36:11,551 -db_helper -INFO -insert_expense called with date: 2024-08-07, amount: 20.0, category: Shopping, notes: bought coconut
+2026-02-11 15:36:11,566 -db_helper -INFO -insert_expense called with date: 2024-08-07, amount: 2.0, category: Rent, notes: New shoes
+2026-02-11 15:57:44,544 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:04:22,094 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:10:27,515 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 16:11:15,374 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-07
+2026-02-11 16:11:58,678 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:14:48,430 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:14:51,730 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:15:36,428 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:16:06,663 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:16:08,795 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:18:48,616 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:18:52,318 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:18:54,380 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:21:12,867 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:21:15,575 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:21:17,665 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:22:44,433 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:22:47,578 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:22:49,659 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:24:08,865 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:24:10,923 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:24:14,886 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:24:23,192 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:24:25,267 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:24:37,524 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:28:11,794 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:28:14,912 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:28:17,003 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:30:19,686 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:30:23,860 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:30:25,924 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:32:48,672 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:32:53,895 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:32:55,988 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:39:52,186 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:39:54,858 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:39:56,944 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-02-11 16:41:34,296 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:41:37,672 -db_helper -INFO -fetch_expenses_for_date called with 2024-08-01
+2026-02-11 16:41:39,768 -db_helper -INFO -fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
